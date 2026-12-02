@@ -33,10 +33,12 @@ return {
             j_ovn_ovn = {
                 name = 'ovn',
                 text = {
-                    "When {C:attention}Boss Blind defeated,",
+                    "When {C:attention}Boss Blind{} is defeated,",
                     "make the leftmost {C:attention}Joker {C:dark_edition}Miasma",
-                    '{C:inactive,s:0.8}"Why do they call it oven when you of in',
-                    '{C:inactive,s:0.8}the cold Joker of out hot eat the Joker"'
+                    Oblivion.sp,
+                    '{C:inactive,s:0.8}"Why do they call it oven',
+                    '{C:inactive,s:0.8}when you of in the cold Joker',
+                    '{C:inactive,s:0.8}of out hot eat the Joker"',
                 }
             },
             j_ovn_bombastic = {
@@ -248,7 +250,8 @@ return {
                     -- above line split b/c too long
                 },
                 corrupted_from = {
-                    "{C:attention}Supernova {}or {C:attention}Constellation"
+                    "{C:attention}Supernova",
+                    "or {C:attention}Constellation"
                 }
             },
             j_ovn_sludge = {
@@ -525,9 +528,10 @@ return {
             j_ovn_bottled_ship_of_theseus = {
                 name = "Bottled Ship of Theseus",
                 text = {
-                    "When a {C:attention}non-Glass card {}is {C:red}destroyed,",
-                    "create a {C:attention}Glass Card",
-                    "of its rank and suit",
+                    "When a {C:attention}non-Glass",
+                    "{C:attention}card {}is {C:red}destroyed,",
+                    "create a {C:attention}Glass Card {}with",
+                    "the same rank and suit",
                 },
                 corrupted_from = {
                     "{C:attention}Trolley Problem"
